@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How do I make a large cappuccino?",
+    "pass": true,
+    "status": "answered",
+    "answer": "b. Press the Cappuccino Button “ ” twice to brew a large cup of cappuccino.",
+    "sources": [
+      {
+        "page": 25,
+        "quote": "b. Press the Cappuccino Button “ ” twice to brew a large cup of cappuccino.",
+        "url": "https://www.osterlatino.com/manuales/cafeteras_espresso/BVSTEM6601.pdf#page=25"
+      }
+    ]
+  },
+  {
+    "question": "¿Cuántas veces debo presionar el botón de capuchino para una taza grande?",
+    "pass": true,
+    "status": "answered",
+    "answer": "b. Presione el botón de Cappuccino “ ” dos veces para colar una taza grande de cappuccino.",
+    "sources": [
+      {
+        "page": 11,
+        "quote": "b. Presione el botón de Cappuccino “ ” dos veces para colar una taza grande de cappuccino.",
+        "url": "https://www.osterlatino.com/manuales/cafeteras_espresso/BVSTEM6601.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "question": "How much caffeine is in a double espresso?",
+    "pass": true,
+    "status": "insufficient_evidence",
+    "answer": "",
+    "sources": []
+  },
+  {
+    "question": "What is the machine's Wi-Fi password?",
+    "pass": true,
+    "status": "insufficient_evidence",
+    "answer": "",
+    "sources": []
+  }
+]
