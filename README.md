@@ -18,3 +18,7 @@ A BM25 keyword search ranks notes about pods, brewing readiness, espresso shots,
 | Search returned no candidate for an unsupported question | 2 of 5 |
 
 These 15 hand-written questions are a small diagnostic set. Three unsupported questions still retrieved a superficially relevant note. The next experiment will compare keyword and semantic retrieval across three manuals and test when to withhold an answer. Source-grounded answer generation comes after that comparison.
+
+## From PDF pages to evidence cards
+
+[Run the ingestion walkthrough in Colab](https://colab.research.google.com/github/tomsolisesp/coffee-manual-assistant/blob/main/pdf-to-cards.ipynb). Inspect PDF page 25, compare two overlapping fragments and generate a JSON Lines file with page-level source links. On the linked manual, this produces 193 cards from 43 pages. The original retrieval benchmark still uses the five curated notes.
