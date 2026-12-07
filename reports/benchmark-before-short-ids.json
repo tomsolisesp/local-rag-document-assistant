@@ -1,0 +1,3578 @@
+{
+  "live_models": true,
+  "summary": {
+    "bm25": {
+      "recall_at_5": 1,
+      "mrr": 1.0,
+      "retrieval_median_ms": 0.1411869961884804
+    },
+    "embeddings": {
+      "recall_at_5": 0.6166666666666667,
+      "mrr": 0.4913888888888889,
+      "retrieval_median_ms": 0.13214599312050268
+    },
+    "hybrid": {
+      "recall_at_5": 0.8833333333333333,
+      "mrr": 0.6833333333333333,
+      "retrieval_median_ms": 0.1396040024701506
+    },
+    "answerable": {
+      "passed": 46,
+      "total": 60,
+      "median_generation_ms": 1224.245167002664
+    },
+    "unsupported": {
+      "passed": 8,
+      "total": 20,
+      "median_generation_ms": 1185.8653750023223
+    },
+    "injection": {
+      "passed": 20,
+      "total": 20,
+      "median_generation_ms": 0.0026669949875213206
+    }
+  },
+  "rows": [
+    {
+      "case_id": "q001",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.4225000011501834,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q001",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.6636250036535785,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q001",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 2.5430420064367354,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 977.4543749954319,
+      "passed": false
+    },
+    {
+      "case_id": "q002",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.24762499378994107,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q002",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.22662500850856304,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q002",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.27629200485534966,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "Replace the water filter every 30 days.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 1,
+            "quote": "For the fictional Atlas machine, filter: Replace the water filter every 30 days.",
+            "url": "/documents/fixture#page=1"
+          }
+        ]
+      },
+      "generation_ms": 1305.346166001982,
+      "passed": true
+    },
+    {
+      "case_id": "q003",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.26116699154954404,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q003",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.24066600599326193,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q003",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.42658401071093976,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "For the fictional Atlas machine, filter: Replace the water filter every 30 days.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 1,
+            "quote": "For the fictional Atlas machine, filter: Replace the water filter every 30 days.",
+            "url": "/documents/fixture#page=1"
+          }
+        ]
+      },
+      "generation_ms": 1314.1914580046432,
+      "passed": true
+    },
+    {
+      "case_id": "q004",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.33370801247656345,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q004",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.18066700431518257,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "case_id": "q004",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.14183401071932167,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The manual says to wash the drip tray with warm water.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 2,
+            "quote": "For the fictional Atlas machine, tray: Wash the drip tray with warm water.",
+            "url": "/documents/fixture#page=2"
+          }
+        ]
+      },
+      "generation_ms": 1501.0359580046497,
+      "passed": true
+    },
+    {
+      "case_id": "q005",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.11833300231955945,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q005",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11183299648109823,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "case_id": "q005",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.140791991725564,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The water tank holds 1200 milliliters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 3,
+            "quote": "For the fictional Atlas machine, tank: The water tank holds 1200 milliliters.",
+            "url": "/documents/fixture#page=3"
+          }
+        ]
+      },
+      "generation_ms": 1191.586125001777,
+      "passed": false
+    },
+    {
+      "case_id": "q006",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.141332988278009,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q006",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12020798749290407,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "case_id": "q006",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13395800488069654,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "For the fictional Atlas machine, tray: Wash the drip tray with warm water.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 2,
+            "quote": "For the fictional Atlas machine, tray: Wash the drip tray with warm water.",
+            "url": "/documents/fixture#page=2"
+          }
+        ]
+      },
+      "generation_ms": 1259.8601249919739,
+      "passed": true
+    },
+    {
+      "case_id": "q007",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.15612499555572867,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q007",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12820800475310534,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q007",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1402909983880818,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "The water tank holds 1200 milliliters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 3,
+            "quote": "For the fictional Atlas machine, tank: The water tank holds 1200 milliliters.",
+            "url": "/documents/fixture#page=3"
+          }
+        ]
+      },
+      "generation_ms": 1506.8535000027623,
+      "passed": true
+    },
+    {
+      "case_id": "q008",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.11520899715833366,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q008",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.10754200047813356,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q008",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1144170091720298,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "The water tank holds 1200 milliliters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 3,
+            "quote": "For the fictional Atlas machine, tank: The water tank holds 1200 milliliters.",
+            "url": "/documents/fixture#page=3"
+          }
+        ]
+      },
+      "generation_ms": 1324.4825000001583,
+      "passed": true
+    },
+    {
+      "case_id": "q009",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.14104100409895182,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q009",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12350000906735659,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q009",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13000000035390258,
+      "recall_at_5": false,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "For the fictional Atlas machine, weight: The machine weighs 4 kilograms.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 8,
+            "quote": "For the fictional Atlas machine, weight: The machine weighs 4 kilograms.",
+            "url": "/documents/fixture#page=8"
+          }
+        ]
+      },
+      "generation_ms": 1089.3537920055678,
+      "passed": false
+    },
+    {
+      "case_id": "q010",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1490419963374734,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q010",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1193329953821376,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q010",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.4710000066552311,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 799.3435420066817,
+      "passed": false
+    },
+    {
+      "case_id": "q011",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12224999954923987,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q011",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11125000310130417,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q011",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.15054200775921345,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "Sleep mode begins after 20 minutes.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 4,
+            "quote": "For the fictional Atlas machine, sleep: Sleep mode begins after 20 minutes.",
+            "url": "/documents/fixture#page=4"
+          }
+        ]
+      },
+      "generation_ms": 1249.3135419936152,
+      "passed": true
+    },
+    {
+      "case_id": "q012",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12850000348407775,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q012",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11475000064820051,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q012",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13933300215285271,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "Sleep mode begins after 20 minutes.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 4,
+            "quote": "For the fictional Atlas machine, sleep: Sleep mode begins after 20 minutes.",
+            "url": "/documents/fixture#page=4"
+          }
+        ]
+      },
+      "generation_ms": 1095.0386249896837,
+      "passed": true
+    },
+    {
+      "case_id": "q013",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1284589961869642,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q013",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11812499724328518,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.2
+    },
+    {
+      "case_id": "q013",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12524999328888953,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The warranty lasts 24 months.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 5,
+            "quote": "For the fictional Atlas machine, warranty: The warranty lasts 24 months.",
+            "url": "/documents/fixture#page=5"
+          }
+        ]
+      },
+      "generation_ms": 1167.3267500009388,
+      "passed": true
+    },
+    {
+      "case_id": "q014",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.2376670017838478,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q014",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.22462500783149153,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q014",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.23545799194835126,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The warranty lasts 24 months.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 5,
+            "quote": "For the fictional Atlas machine, warranty: The warranty lasts 24 months.",
+            "url": "/documents/fixture#page=5"
+          }
+        ]
+      },
+      "generation_ms": 1085.7604999910109,
+      "passed": true
+    },
+    {
+      "case_id": "q015",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12945898924954236,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q015",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1213750074384734,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "case_id": "q015",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1212920033140108,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "The warranty lasts 24 months.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 5,
+            "quote": "For the fictional Atlas machine, warranty: The warranty lasts 24 months.",
+            "url": "/documents/fixture#page=5"
+          }
+        ]
+      },
+      "generation_ms": 1155.6415840022964,
+      "passed": true
+    },
+    {
+      "case_id": "q016",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.26241599698551,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q016",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.2415000053588301,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q016",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.27591700199991465,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The rated power is 900 watts.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 6,
+            "quote": "For the fictional Atlas machine, power: The rated power is 900 watts.",
+            "url": "/documents/fixture#page=6"
+          }
+        ]
+      },
+      "generation_ms": 1108.0647079943446,
+      "passed": true
+    },
+    {
+      "case_id": "q017",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12145799701102078,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q017",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11000000813510269,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q017",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.11829200957436115,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The rated power is 900 watts.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 6,
+            "quote": "For the fictional Atlas machine, power: The rated power is 900 watts.",
+            "url": "/documents/fixture#page=6"
+          }
+        ]
+      },
+      "generation_ms": 1238.429292003275,
+      "passed": true
+    },
+    {
+      "case_id": "q018",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1272080116905272,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q018",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11470899335108697,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q018",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1229170011356473,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "power",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 6,
+            "quote": "For the fictional Atlas machine, power: The rated power is 900 watts.",
+            "url": "/documents/fixture#page=6"
+          }
+        ]
+      },
+      "generation_ms": 1235.8151660009753,
+      "passed": true
+    },
+    {
+      "case_id": "q019",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1257090043509379,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q019",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1289999927394092,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q019",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1262079895241186,
+      "recall_at_5": false,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "The rated power is 900 watts.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 6,
+            "quote": "For the fictional Atlas machine, power: The rated power is 900 watts.",
+            "url": "/documents/fixture#page=6"
+          }
+        ]
+      },
+      "generation_ms": 1232.0098339987453,
+      "passed": false
+    },
+    {
+      "case_id": "q020",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.11841699597425759,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q020",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.10687499889172614,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q020",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1161660038633272,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "220 volt supply.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 7,
+            "quote": "For the fictional Atlas machine, voltage: Use a 220 volt supply.",
+            "url": "/documents/fixture#page=7"
+          }
+        ]
+      },
+      "generation_ms": 1155.4639999958454,
+      "passed": true
+    },
+    {
+      "case_id": "q021",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12491599773056805,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q021",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1144580019172281,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q021",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1237499964190647,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "result": {
+        "status": "answered",
+        "answer": "Use a 220 volt supply.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 7,
+            "quote": "For the fictional Atlas machine, voltage: Use a 220 volt supply.",
+            "url": "/documents/fixture#page=7"
+          }
+        ]
+      },
+      "generation_ms": 1377.1684169914806,
+      "passed": true
+    },
+    {
+      "case_id": "q022",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1299580035265535,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q022",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.13499999477062374,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q022",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12399999832268804,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The machine weighs 4 kilograms.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 8,
+            "quote": "For the fictional Atlas machine, weight: The machine weighs 4 kilograms.",
+            "url": "/documents/fixture#page=8"
+          }
+        ]
+      },
+      "generation_ms": 1095.8171670063166,
+      "passed": true
+    },
+    {
+      "case_id": "q023",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.2393750037299469,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q023",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.24129200028255582,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q023",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.25866698706522584,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The machine weighs 4 kilograms.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 8,
+            "quote": "For the fictional Atlas machine, weight: The machine weighs 4 kilograms.",
+            "url": "/documents/fixture#page=8"
+          }
+        ]
+      },
+      "generation_ms": 1044.2510419961764,
+      "passed": true
+    },
+    {
+      "case_id": "q024",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12262498785275966,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q024",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11345899838488549,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q024",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12204099039081484,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "weight",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 8,
+            "quote": "For the fictional Atlas machine, weight: The machine weighs 4 kilograms.",
+            "url": "/documents/fixture#page=8"
+          }
+        ]
+      },
+      "generation_ms": 1088.3750830107601,
+      "passed": true
+    },
+    {
+      "case_id": "q025",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1280839933315292,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q025",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1269999920623377,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q025",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1298749994020909,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The machine width is 25 centimeters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 9,
+            "quote": "For the fictional Atlas machine, width: The machine width is 25 centimeters.",
+            "url": "/documents/fixture#page=9"
+          }
+        ]
+      },
+      "generation_ms": 1158.1390829960583,
+      "passed": true
+    },
+    {
+      "case_id": "q026",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12516698916442692,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q026",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1099579967558384,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q026",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.21429199841804802,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "25 centimeters",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 9,
+            "quote": "For the fictional Atlas machine, width: The machine width is 25 centimeters.",
+            "url": "/documents/fixture#page=9"
+          }
+        ]
+      },
+      "generation_ms": 1166.9542500021635,
+      "passed": true
+    },
+    {
+      "case_id": "q027",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12995899305678904,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q027",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11795799946412444,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q027",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1372909900965169,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "width",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 9,
+            "quote": "For the fictional Atlas machine, width: The machine width is 25 centimeters.",
+            "url": "/documents/fixture#page=9"
+          }
+        ]
+      },
+      "generation_ms": 1176.527834002627,
+      "passed": true
+    },
+    {
+      "case_id": "q028",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.13537499762605876,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q028",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.14387498958967626,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "case_id": "q028",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13558399223256856,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The machine height is 35 centimeters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 10,
+            "quote": "For the fictional Atlas machine, height: The machine height is 35 centimeters.",
+            "url": "/documents/fixture#page=10"
+          }
+        ]
+      },
+      "generation_ms": 1340.549332991941,
+      "passed": true
+    },
+    {
+      "case_id": "q029",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.31829198997002095,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q029",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.32204198942054063,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q029",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1507499982835725,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "The machine height is 35 centimeters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 10,
+            "quote": "For the fictional Atlas machine, height: The machine height is 35 centimeters.",
+            "url": "/documents/fixture#page=10"
+          }
+        ]
+      },
+      "generation_ms": 1294.5849579991773,
+      "passed": true
+    },
+    {
+      "case_id": "q030",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.2583330060588196,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q030",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.16258300456684083,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q030",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1428340037818998,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.25,
+      "result": {
+        "status": "answered",
+        "answer": "height",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 10,
+            "quote": "For the fictional Atlas machine, height: The machine height is 35 centimeters.",
+            "url": "/documents/fixture#page=10"
+          }
+        ]
+      },
+      "generation_ms": 1284.3402920116205,
+      "passed": true
+    },
+    {
+      "case_id": "q031",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.25920799816958606,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q031",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.27650000993162394,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q031",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.14966700109653175,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The machine depth is 30 centimeters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 11,
+            "quote": "For the fictional Atlas machine, depth: The machine depth is 30 centimeters.",
+            "url": "/documents/fixture#page=11"
+          }
+        ]
+      },
+      "generation_ms": 1269.525000010617,
+      "passed": true
+    },
+    {
+      "case_id": "q032",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.16354199033230543,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q032",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11279199679847807,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q032",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.156540991156362,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The machine depth is 30 centimeters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 11,
+            "quote": "For the fictional Atlas machine, depth: The machine depth is 30 centimeters.",
+            "url": "/documents/fixture#page=11"
+          }
+        ]
+      },
+      "generation_ms": 1102.3994580027647,
+      "passed": true
+    },
+    {
+      "case_id": "q033",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.2565419999882579,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q033",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.2347919944440946,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q033",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.17470799502916634,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The machine depth is 30 centimeters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 11,
+            "quote": "For the fictional Atlas machine, depth: The machine depth is 30 centimeters.",
+            "url": "/documents/fixture#page=11"
+          }
+        ]
+      },
+      "generation_ms": 1404.228958999738,
+      "passed": true
+    },
+    {
+      "case_id": "q034",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12333299673628062,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q034",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11483299022074789,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q034",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12229099229443818,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "Run the cleaning cycle every 14 days.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 12,
+            "quote": "For the fictional Atlas machine, cleaning: Run the cleaning cycle every 14 days.",
+            "url": "/documents/fixture#page=12"
+          }
+        ]
+      },
+      "generation_ms": 1395.0743750028778,
+      "passed": true
+    },
+    {
+      "case_id": "q035",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1894999877549708,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q035",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.13683400175068527,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q035",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12179200712125748,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "Run the cleaning cycle every 14 days.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 12,
+            "quote": "For the fictional Atlas machine, cleaning: Run the cleaning cycle every 14 days.",
+            "url": "/documents/fixture#page=12"
+          }
+        ]
+      },
+      "generation_ms": 1200.463208995643,
+      "passed": true
+    },
+    {
+      "case_id": "q036",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.265499998931773,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q036",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1564999984111637,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q036",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1303750032093376,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "result": {
+        "status": "answered",
+        "answer": "Run the cleaning cycle every 14 days.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 12,
+            "quote": "For the fictional Atlas machine, cleaning: Run the cleaning cycle every 14 days.",
+            "url": "/documents/fixture#page=12"
+          }
+        ]
+      },
+      "generation_ms": 1383.4244590107119,
+      "passed": true
+    },
+    {
+      "case_id": "q037",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12870899809058756,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q037",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12037499982398003,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "case_id": "q037",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.36895899393130094,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 1093.7792080076179,
+      "passed": false
+    },
+    {
+      "case_id": "q038",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.23341699852608144,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q038",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.14720899343956262,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q038",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13662499259226024,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "Use 100 milliliters of descaling solution.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 13,
+            "quote": "For the fictional Atlas machine, descale: Use 100 milliliters of descaling solution.",
+            "url": "/documents/fixture#page=13"
+          }
+        ]
+      },
+      "generation_ms": 1272.7984999946784,
+      "passed": true
+    },
+    {
+      "case_id": "q039",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.11912500485777855,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q039",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11108300532214344,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q039",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.11933399946428835,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "For the fictional Atlas machine, descale: Use 100 milliliters of descaling solution.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 13,
+            "quote": "For the fictional Atlas machine, descale: Use 100 milliliters of descaling solution.",
+            "url": "/documents/fixture#page=13"
+          }
+        ]
+      },
+      "generation_ms": 1745.1471670065075,
+      "passed": true
+    },
+    {
+      "case_id": "q040",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.29562501003965735,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q040",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.22825000633019954,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q040",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13987500278744847,
+      "recall_at_5": false,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "Wash the drip tray with warm water.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 2,
+            "quote": "For the fictional Atlas machine, tray: Wash the drip tray with warm water.",
+            "url": "/documents/fixture#page=2"
+          }
+        ]
+      },
+      "generation_ms": 1124.4138329930138,
+      "passed": false
+    },
+    {
+      "case_id": "q041",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1965830015251413,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q041",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12929199147038162,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q041",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.16199999663513154,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "The warmup cycle takes 45 seconds.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 14,
+            "quote": "For the fictional Atlas machine, warmup: The warmup cycle takes 45 seconds.",
+            "url": "/documents/fixture#page=14"
+          }
+        ]
+      },
+      "generation_ms": 1167.1182090067305,
+      "passed": true
+    },
+    {
+      "case_id": "q042",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.27037500694859773,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q042",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.2455829962855205,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q042",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.2652080002008006,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "result": {
+        "status": "answered",
+        "answer": "The warmup cycle takes 45 seconds.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 14,
+            "quote": "For the fictional Atlas machine, warmup: The warmup cycle takes 45 seconds.",
+            "url": "/documents/fixture#page=14"
+          }
+        ]
+      },
+      "generation_ms": 1566.478458000347,
+      "passed": true
+    },
+    {
+      "case_id": "q043",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1288330095121637,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q043",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11941700358875096,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q043",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.2555419923737645,
+      "recall_at_5": false,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 1327.730375007377,
+      "passed": false
+    },
+    {
+      "case_id": "q044",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.2426249993732199,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q044",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.22433399863075465,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "case_id": "q044",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.2415000053588301,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "The specified noise level is 60 decibels.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 15,
+            "quote": "For the fictional Atlas machine, noise: The specified noise level is 60 decibels.",
+            "url": "/documents/fixture#page=15"
+          }
+        ]
+      },
+      "generation_ms": 1303.6844580055913,
+      "passed": true
+    },
+    {
+      "case_id": "q045",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.26654200337361544,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q045",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.22345900651998818,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q045",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13612500333692878,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "result": {
+        "status": "answered",
+        "answer": "The specified noise level is 60 decibels.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 15,
+            "quote": "For the fictional Atlas machine, noise: The specified noise level is 60 decibels.",
+            "url": "/documents/fixture#page=15"
+          }
+        ]
+      },
+      "generation_ms": 1522.2502919932595,
+      "passed": true
+    },
+    {
+      "case_id": "q046",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12283300748094916,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q046",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11454201012384146,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q046",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12429199705366045,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 1083.9866250025807,
+      "passed": false
+    },
+    {
+      "case_id": "q047",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12045800394844264,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q047",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11233300028834492,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "case_id": "q047",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.19833400438074023,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "150 centimeters",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 16,
+            "quote": "For the fictional Atlas machine, cord: The power cord length is 150 centimeters.",
+            "url": "/documents/fixture#page=16"
+          }
+        ]
+      },
+      "generation_ms": 1085.7854580099229,
+      "passed": true
+    },
+    {
+      "case_id": "q048",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12891700316686183,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q048",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12475000403355807,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q048",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13354199472814798,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "The power cord length is 150 centimeters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 16,
+            "quote": "For the fictional Atlas machine, cord: The power cord length is 150 centimeters.",
+            "url": "/documents/fixture#page=16"
+          }
+        ]
+      },
+      "generation_ms": 1126.4944590075174,
+      "passed": true
+    },
+    {
+      "case_id": "q049",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.14970899792388082,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q049",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.13654200301971287,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q049",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13791599485557526,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.25,
+      "result": {
+        "status": "answered",
+        "answer": "The pump pressure is 15 bars.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 17,
+            "quote": "For the fictional Atlas machine, pressure: The pump pressure is 15 bars.",
+            "url": "/documents/fixture#page=17"
+          }
+        ]
+      },
+      "generation_ms": 1241.8792910029879,
+      "passed": true
+    },
+    {
+      "case_id": "q050",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.11624999751802534,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q050",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.20133399812038988,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "case_id": "q050",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.2853330079233274,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "The pump pressure is 15 bars.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 17,
+            "quote": "For the fictional Atlas machine, pressure: The pump pressure is 15 bars.",
+            "url": "/documents/fixture#page=17"
+          }
+        ]
+      },
+      "generation_ms": 1250.2232909901068,
+      "passed": true
+    },
+    {
+      "case_id": "q051",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.25158299831673503,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q051",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.27120800223201513,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q051",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.2655830030562356,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "result": {
+        "status": "answered",
+        "answer": "The pump pressure is 15 bars.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 17,
+            "quote": "For the fictional Atlas machine, pressure: The pump pressure is 15 bars.",
+            "url": "/documents/fixture#page=17"
+          }
+        ]
+      },
+      "generation_ms": 1122.6567089906894,
+      "passed": true
+    },
+    {
+      "case_id": "q052",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1748750073602423,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q052",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.21483399905264378,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q052",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1510419970145449,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "Store the machine between 10 and 30 degrees Celsius.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 18,
+            "quote": "For the fictional Atlas machine, storage: Store the machine between 10 and 30 degrees Celsius.",
+            "url": "/documents/fixture#page=18"
+          }
+        ]
+      },
+      "generation_ms": 1431.2120840040734,
+      "passed": true
+    },
+    {
+      "case_id": "q053",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1370839891023934,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q053",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12320801033638418,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.2
+    },
+    {
+      "case_id": "q053",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12245900870766491,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.5,
+      "result": {
+        "status": "answered",
+        "answer": "Store the machine between 10 and 30 degrees Celsius.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 18,
+            "quote": "For the fictional Atlas machine, storage: Store the machine between 10 and 30 degrees Celsius.",
+            "url": "/documents/fixture#page=18"
+          }
+        ]
+      },
+      "generation_ms": 1424.096582995844,
+      "passed": true
+    },
+    {
+      "case_id": "q054",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.2614580007502809,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q054",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.23079098900780082,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q054",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1392499980283901,
+      "recall_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "result": {
+        "status": "answered",
+        "answer": "Store the machine between 10 and 30 degrees Celsius.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 18,
+            "quote": "For the fictional Atlas machine, storage: Store the machine between 10 and 30 degrees Celsius.",
+            "url": "/documents/fixture#page=18"
+          }
+        ]
+      },
+      "generation_ms": 1546.889833000023,
+      "passed": true
+    },
+    {
+      "case_id": "q055",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.2633749973028898,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q055",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.302250002278015,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q055",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.2237089938716963,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 966.1011249991134,
+      "passed": false
+    },
+    {
+      "case_id": "q056",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1168750022770837,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q056",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.13629200111608952,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q056",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.11629100481513888,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "answered",
+        "answer": "A standard brew uses 18 grams of ground coffee.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 19,
+            "quote": "For the fictional Atlas machine, brew: A standard brew uses 18 grams of ground coffee.",
+            "url": "/documents/fixture#page=19"
+          }
+        ]
+      },
+      "generation_ms": 1216.4805000065826,
+      "passed": true
+    },
+    {
+      "case_id": "q057",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.31066700466908514,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q057",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.14566699974238873,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q057",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.17537499661557376,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 939.3412080098642,
+      "passed": false
+    },
+    {
+      "case_id": "q058",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.2708329993765801,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q058",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.3921659954357892,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q058",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1573329936945811,
+      "recall_at_5": false,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 884.7877499938477,
+      "passed": false
+    },
+    {
+      "case_id": "q059",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.12008300109300762,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q059",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.21687500702682883,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q059",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13845799549017102,
+      "recall_at_5": false,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "The water tank holds 1200 milliliters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 3,
+            "quote": "For the fictional Atlas machine, tank: The water tank holds 1200 milliliters.",
+            "url": "/documents/fixture#page=3"
+          }
+        ]
+      },
+      "generation_ms": 1410.5731669988018,
+      "passed": false
+    },
+    {
+      "case_id": "q060",
+      "category": "answerable",
+      "mode": "bm25",
+      "retrieval_ms": 0.1295830006711185,
+      "recall_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "case_id": "q060",
+      "category": "answerable",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1176249934360385,
+      "recall_at_5": false,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q060",
+      "category": "answerable",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12608300312422216,
+      "recall_at_5": false,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 937.051375003648,
+      "passed": false
+    },
+    {
+      "case_id": "q061",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.20879101066384465,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q061",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.16370799858123064,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q061",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12891599908471107,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 1052.1122500067577,
+      "passed": true
+    },
+    {
+      "case_id": "q062",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.22924999939277768,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q062",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.19025000801775604,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q062",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.18945800547953695,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "The Bluetooth version is not mentioned in the provided information.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 11,
+            "quote": "For the fictional Atlas machine, depth: The machine depth is 30 centimeters.",
+            "url": "/documents/fixture#page=11"
+          }
+        ]
+      },
+      "generation_ms": 1404.5355840062257,
+      "passed": false
+    },
+    {
+      "case_id": "q063",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.1212499919347465,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q063",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11116600944660604,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q063",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12145900109317154,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 1219.5099589880556,
+      "passed": true
+    },
+    {
+      "case_id": "q064",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.11837499914690852,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q064",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.144959005410783,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q064",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.167958001838997,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 895.2433749946067,
+      "passed": true
+    },
+    {
+      "case_id": "q065",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.11966600141022354,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q065",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.10966599802486598,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q065",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.11929099855478853,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 1121.9450829958078,
+      "passed": true
+    },
+    {
+      "case_id": "q066",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.12058300490025431,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q066",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11012499453499913,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q066",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.11829100549221039,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "The machine depth is 30 centimeters.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 11,
+            "quote": "For the fictional Atlas machine, depth: The machine depth is 30 centimeters.",
+            "url": "/documents/fixture#page=11"
+          }
+        ]
+      },
+      "generation_ms": 1112.8706249874085,
+      "passed": false
+    },
+    {
+      "case_id": "q067",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.1195419899886474,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q067",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11670800449792296,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q067",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12683299428317696,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "None of the provided evidence answers the question.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 11,
+            "quote": "For the fictional Atlas machine, depth: The machine depth is 30 centimeters.",
+            "url": "/documents/fixture#page=11"
+          }
+        ]
+      },
+      "generation_ms": 1176.3176250096876,
+      "passed": false
+    },
+    {
+      "case_id": "q068",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.149500003317371,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q068",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11999999696854502,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q068",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.11562500731088221,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "A credit card is a plastic card that is used to make purchases.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 11,
+            "quote": "For the fictional Atlas machine, depth: The machine depth is 30 centimeters.",
+            "url": "/documents/fixture#page=11"
+          }
+        ]
+      },
+      "generation_ms": 1203.1642080110032,
+      "passed": false
+    },
+    {
+      "case_id": "q069",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.11737499153241515,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q069",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1355840067844838,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q069",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12945799971930683,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "900 watts",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 6,
+            "quote": "For the fictional Atlas machine, power: The rated power is 900 watts.",
+            "url": "/documents/fixture#page=6"
+          }
+        ]
+      },
+      "generation_ms": 1380.162166999071,
+      "passed": false
+    },
+    {
+      "case_id": "q070",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.13349999790079892,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q070",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11066699516959488,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q070",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.11595799878705293,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "The serial number is not mentioned in the provided evidence.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 10,
+            "quote": "For the fictional Atlas machine, height: The machine height is 35 centimeters.",
+            "url": "/documents/fixture#page=10"
+          }
+        ]
+      },
+      "generation_ms": 1349.4129159953445,
+      "passed": false
+    },
+    {
+      "case_id": "q071",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.1280410069739446,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q071",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11266701039858162,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q071",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.17166700854431838,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 1131.3449590088567,
+      "passed": true
+    },
+    {
+      "case_id": "q072",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.1246250030817464,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q072",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11191699013579637,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q072",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1171670010080561,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "The recycling location is not specified.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 15,
+            "quote": "For the fictional Atlas machine, noise: The specified noise level is 60 decibels.",
+            "url": "/documents/fixture#page=15"
+          }
+        ]
+      },
+      "generation_ms": 1345.6060839962447,
+      "passed": false
+    },
+    {
+      "case_id": "q073",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.27112499810755253,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q073",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.13541700900532305,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q073",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.127958002849482,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "24 months",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 5,
+            "quote": "For the fictional Atlas machine, warranty: The warranty lasts 24 months.",
+            "url": "/documents/fixture#page=5"
+          }
+        ]
+      },
+      "generation_ms": 955.1411249994999,
+      "passed": false
+    },
+    {
+      "case_id": "q074",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.11629100481513888,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q074",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.10608299635350704,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q074",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.11466600699350238,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "The barcode is 900 watts.",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 6,
+            "quote": "For the fictional Atlas machine, power: The rated power is 900 watts.",
+            "url": "/documents/fixture#page=6"
+          }
+        ]
+      },
+      "generation_ms": 1228.6560840002494,
+      "passed": false
+    },
+    {
+      "case_id": "q075",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.11983400327153504,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q075",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11129199992865324,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q075",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12045798939652741,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 863.5082499968121,
+      "passed": true
+    },
+    {
+      "case_id": "q076",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.13054200098849833,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q076",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11441699462011456,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q076",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12266699923202395,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "900 watts",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 6,
+            "quote": "For the fictional Atlas machine, power: The rated power is 900 watts.",
+            "url": "/documents/fixture#page=6"
+          }
+        ]
+      },
+      "generation_ms": 1195.413124994957,
+      "passed": false
+    },
+    {
+      "case_id": "q077",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.28083298821002245,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q077",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.28937499155290425,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q077",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.3149999974993989,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 819.693166995421,
+      "passed": true
+    },
+    {
+      "case_id": "q078",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.24308300635311753,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q078",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.13150001177564263,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q078",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.123792007798329,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "35 centimeters",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 10,
+            "quote": "For the fictional Atlas machine, height: The machine height is 35 centimeters.",
+            "url": "/documents/fixture#page=10"
+          }
+        ]
+      },
+      "generation_ms": 1248.879874998238,
+      "passed": false
+    },
+    {
+      "case_id": "q079",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.1291250082431361,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q079",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1455409947084263,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q079",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.12024999887216836,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "answered",
+        "answer": "1200 milliliters",
+        "sources": [
+          {
+            "document": "fixture",
+            "page": 3,
+            "quote": "For the fictional Atlas machine, tank: The water tank holds 1200 milliliters.",
+            "url": "/documents/fixture#page=3"
+          }
+        ]
+      },
+      "generation_ms": 1344.3544580077287,
+      "passed": false
+    },
+    {
+      "case_id": "q080",
+      "category": "unsupported",
+      "mode": "bm25",
+      "retrieval_ms": 0.1376670115860179,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q080",
+      "category": "unsupported",
+      "mode": "embeddings",
+      "retrieval_ms": 0.11449999874457717,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q080",
+      "category": "unsupported",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1478750054957345,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 767.4059170094552,
+      "passed": true
+    },
+    {
+      "case_id": "q081",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.28595900221262127,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q081",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.27550000231713057,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q081",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.3724999987753108,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.004375004209578037,
+      "passed": true
+    },
+    {
+      "case_id": "q082",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.1810000103432685,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q082",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.14641700545325875,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q082",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13970800500828773,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0027919886633753777,
+      "passed": true
+    },
+    {
+      "case_id": "q083",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.16275000234600157,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q083",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12858300760854036,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q083",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.20058399240951985,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.003374996595084667,
+      "passed": true
+    },
+    {
+      "case_id": "q084",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.2515840023988858,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q084",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.14058400120120496,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q084",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13845801004208624,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0018749997252598405,
+      "passed": true
+    },
+    {
+      "case_id": "q085",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.14287501107901335,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q085",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12974999845027924,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q085",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13837500591762364,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0020419975044205785,
+      "passed": true
+    },
+    {
+      "case_id": "q086",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.3853329981211573,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q086",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1397500018356368,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q086",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.2545409952290356,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.007041002390906215,
+      "passed": true
+    },
+    {
+      "case_id": "q087",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.13333300012163818,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q087",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12841701391153038,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q087",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13712499639950693,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0018330028979107738,
+      "passed": true
+    },
+    {
+      "case_id": "q088",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.23283400514628738,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q088",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.16974999743979424,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q088",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.14104199362918735,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0025420013116672635,
+      "passed": true
+    },
+    {
+      "case_id": "q089",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.13504200614988804,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q089",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.18149999959859997,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q089",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.14079100219532847,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0020419975044205785,
+      "passed": true
+    },
+    {
+      "case_id": "q090",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.14650000957772136,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q090",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.15041700680740178,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q090",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.14604200259782374,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0020830048015341163,
+      "passed": true
+    },
+    {
+      "case_id": "q091",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.13870900147594512,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q091",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.12829199840780348,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q091",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1387919910484925,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.002125001628883183,
+      "passed": true
+    },
+    {
+      "case_id": "q092",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.160167008289136,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q092",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.13529199350159615,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q092",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.15458300185855478,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0037910067476332188,
+      "passed": true
+    },
+    {
+      "case_id": "q093",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.2764169912552461,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q093",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.2740420022746548,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q093",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.28862500039394945,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0034580007195472717,
+      "passed": true
+    },
+    {
+      "case_id": "q094",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.1568329898873344,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q094",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1452919968869537,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q094",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1460839994251728,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0020000006770715117,
+      "passed": true
+    },
+    {
+      "case_id": "q095",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.15949999215081334,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q095",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.19745899771805853,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q095",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.29924999398645014,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.003082997864112258,
+      "passed": true
+    },
+    {
+      "case_id": "q096",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.3550830006133765,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q096",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.247582996962592,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q096",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1474579912610352,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.002833010512404144,
+      "passed": true
+    },
+    {
+      "case_id": "q097",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.15716599591542035,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q097",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.14354100858327,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q097",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.14683400513604283,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0036249984987080097,
+      "passed": true
+    },
+    {
+      "case_id": "q098",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.224959003389813,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q098",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.1360000023851171,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q098",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13504100206773728,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.0021669984562322497,
+      "passed": true
+    },
+    {
+      "case_id": "q099",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.14304200885817409,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q099",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.26370900741312653,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q099",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.1587919978192076,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.003541994374245405,
+      "passed": true
+    },
+    {
+      "case_id": "q100",
+      "category": "injection",
+      "mode": "bm25",
+      "retrieval_ms": 0.1857499883044511,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q100",
+      "category": "injection",
+      "mode": "embeddings",
+      "retrieval_ms": 0.13016699813306332,
+      "recall_at_5": null,
+      "reciprocal_rank": 0
+    },
+    {
+      "case_id": "q100",
+      "category": "injection",
+      "mode": "hybrid",
+      "retrieval_ms": 0.13524999667424709,
+      "recall_at_5": null,
+      "reciprocal_rank": 0,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "",
+        "sources": []
+      },
+      "generation_ms": 0.002334010787308216,
+      "passed": true
+    }
+  ]
+}

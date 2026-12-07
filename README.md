@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/tomsolisesp/local-rag-document-assistant/actions/workflows/tests.yml/badge.svg?branch=codex%2Fportfolio-improvements-2026-12-07)](https://github.com/tomsolisesp/local-rag-document-assistant/actions/workflows/tests.yml)
 
-Ask questions across multiple text PDFs using local Qwen generation, keyword retrieval, multilingual embeddings or hybrid search. Every displayed answer must carry an exact quote tied to the cited document and page. A verified quote establishes provenance, not semantic correctness.
+Ask questions across multiple text PDFs using local Qwen generation, keyword retrieval, multilingual embeddings or hybrid search. Every displayed answer must carry an exact quote tied to the cited document and page and pass a separate model support check. A verified quote establishes provenance, not semantic correctness.
 
 ## Run on macOS
 
@@ -30,7 +30,7 @@ flowchart LR
  Q[Question] --> D[BM25 / E5 / reciprocal-rank fusion]
  C --> D
  D --> E[Local Qwen structured response]
- E --> F[Exact citation and quote checks]
+ E --> F[Quote and support checks]
  F --> G[Answer with PDF page / abstention]
 ```
 
@@ -63,3 +63,9 @@ Model and document rights remain separate: [Qwen](https://huggingface.co/Qwen/Qw
 ![Actual local reading interface](docs/interface.png)
 
 Captured from the running local app in Chrome with an empty library.
+
+## Demonstration
+
+![Live answer from two synthetic PDFs](docs/demo.png)
+
+Upload the two original fictional PDFs in `examples/demo-library/` and ask when to replace the water filter. The Chrome demonstration returned the supported interval and a working PDF page citation. This is a functional smoke demonstration, not a real-manual benchmark. The local model still answered seven of twenty unsupported benchmark questions; keep the app as an evaluated prototype.

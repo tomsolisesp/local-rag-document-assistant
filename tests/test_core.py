@@ -78,3 +78,60 @@ def test_hybrid_and_semantic():
         )[0]
         == p2
     )
+
+
+def test_short_model_reference_preserves_real_provenance(monkeypatch):
+    from document_assistant import core
+    import json
+
+    source = Passage(
+        "a" * 64 + ":1:0", "b" * 64, 7, "Replace the water filter every thirty days."
+    )
+
+    def provider(url, payload):
+        if payload["response_format"]["json_schema"]["name"] == "evidence_support":
+            return {"choices": [{"message": {"content": '{"verdict": "supported"}'}}]}
+        evidence = json.loads(payload["messages"][1]["content"])["evidence"]
+        assert evidence[0]["id"] == "p1"
+        return {
+            "choices": [
+                {
+                    "message": {
+                        "content": json.dumps(
+                            {
+                                "answer": "Every thirty days.",
+                                "id": "p1",
+                                "quote": source.text,
+                            }
+                        )
+                    }
+                }
+            ]
+        }
+
+    monkeypatch.setattr(core, "post", provider)
+    result = answer("When should I replace the filter?", [source], "unused")
+    assert result["status"] == "answered"
+    assert result["sources"][0]["document"] == source.document
+    assert result["sources"][0]["page"] == 7
+
+
+def test_unsupported_quote_abstains(monkeypatch):
+    from document_assistant import core
+    import json
+
+    calls = iter(
+        [
+            {"answer": "It costs ten dollars.", "id": "p1", "quote": P.text},
+            {"verdict": "unsupported"},
+        ]
+    )
+    monkeypatch.setattr(
+        core,
+        "post",
+        lambda *args: {"choices": [{"message": {"content": json.dumps(next(calls))}}]},
+    )
+    assert (
+        answer("How much does it cost?", [P], "unused")["status"]
+        == "insufficient_evidence"
+    )
