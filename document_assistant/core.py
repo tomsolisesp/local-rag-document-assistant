@@ -2,7 +2,7 @@
 
 from collections import Counter
 from dataclasses import dataclass, asdict, replace
-import json, math, re
+import json, math, re, unicodedata
 from urllib.request import Request, urlopen
 import numpy as np
 
@@ -15,10 +15,10 @@ class Passage:
     text: str
 
 
-def chunks(text, size=100, overlap=20):
+def chunks(text, size=200, overlap=40):
     if not 0 <= overlap < size:
         raise ValueError("Invalid overlap")
-    words = text.split()
+    words = unicodedata.normalize("NFKC", text).split()
     for start in range(0, len(words), size - overlap):
         yield " ".join(words[start : start + size])
         if start + size >= len(words):
@@ -127,6 +127,18 @@ def validate_answer(reply, hits):
     return dict(ABSTAIN)
 
 
+# Deliberately conservative English lexical check. It is a relevance filter,
+# not semantic proof; paraphrases without shared terms can be rejected.
+# Use the source passage for topic context: a short table quote may omit its heading.
+QUERY_STOP = set("a an the is are was were be been being what which who whose when where why how much many long often do does did can could should would will may must have has had i we you it its my your please tell me about according to document documents manual passage evidence say says give find instruction instructions specification specifications for of on in at by and or with from this that these those".split())
+
+
+def relevant_quote(question, quote):
+    terms = {t.rstrip("s") for t in tokens(question) if t not in QUERY_STOP}
+    evidence = {t.rstrip("s") for t in tokens(quote)}
+    return bool(terms) and len(terms & evidence) / len(terms) >= 0.5
+
+
 def answer(question, hits, chat_url):
     if INJECTION.search(question):
         return dict(ABSTAIN)
@@ -171,6 +183,10 @@ def answer(question, hits, chat_url):
         )
         if result["status"] != "answered":
             return result
+        quote = result["sources"][0]["quote"]
+        source = next(p for p in hits if p.document == result["sources"][0]["document"] and p.page == result["sources"][0]["page"] and quote in p.text)
+        if not relevant_quote(question, source.text):
+            return dict(ABSTAIN)
         check = post(
             chat_url + "/v1/chat/completions",
             {
@@ -222,10 +238,12 @@ def answer(question, hits, chat_url):
             },
         )
         supported = json.loads(check["choices"][0]["message"]["content"])
-        return (
-            result
-            if isinstance(supported, dict) and supported.get("verdict") == "supported"
-            else dict(ABSTAIN)
-        )
+        if not isinstance(supported, dict) or supported.get("verdict") != "supported":
+            return dict(ABSTAIN)
+        # Show only the verified source excerpt. Generated paraphrases may add
+        # unsupported claims even when their accompanying quote is authentic.
+        result["answer"] = quote
+        result["answer_mode"] = "source_excerpt"
+        return result
     except (KeyError, IndexError, TypeError, ValueError):
         return dict(ABSTAIN)

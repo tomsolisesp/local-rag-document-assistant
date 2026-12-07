@@ -2,11 +2,11 @@
 
 [![Tests](https://github.com/tomsolisesp/local-rag-document-assistant/actions/workflows/tests.yml/badge.svg?branch=codex%2Fportfolio-improvements-2026-12-07)](https://github.com/tomsolisesp/local-rag-document-assistant/actions/workflows/tests.yml)
 
-Ask questions across multiple text PDFs using local Qwen generation, keyword retrieval, multilingual embeddings or hybrid search. Every displayed answer must carry an exact quote tied to the cited document and page and pass a separate model support check. A verified quote establishes provenance, not semantic correctness.
+Ask questions across multiple text PDFs using local Qwen generation, keyword retrieval, multilingual embeddings or hybrid search. Every displayed answer is a source excerpt tied to its document and page, checked for exact text, lexical relevance and model support. Generated paraphrases are not displayed. A verified quote establishes provenance, not semantic correctness.
 
 ## Run on macOS
 
-Install Python 3.11+ and llama.cpp (`brew install llama.cpp`), then run `./run.sh`. The launcher downloads checksum-verified Qwen and E5 models, imports the Oster manual if the library is empty, and opens an API at http://127.0.0.1:8787. Add further PDFs from the library panel. The first run requires internet access and roughly 2 GB for model weights.
+Install Python 3.11+ and llama.cpp (`brew install llama.cpp`), then run `./run.sh`. The launcher downloads checksum-verified Qwen and E5 models, starts with an empty library, and opens an API at http://127.0.0.1:8787. Add further PDFs from the library panel. The first run requires internet access and roughly 5.2 GB for Qwen 2.5 7B Q4_K_M and E5 weights. The measured machine had 24 GB RAM; requirements and speed vary with context size and backend.
 
 For an existing local model server:
 
@@ -34,7 +34,7 @@ flowchart LR
  F --> G[Answer with PDF page / abstention]
 ```
 
-`document_assistant/core.py` handles retrieval and answer validation; `store.py` stores each document with its SHA-256 and page passages; `api.py` serves FastAPI and the reading interface. The original CLI remains in `rag.py`; the previous web app and evaluator are preserved in `legacy/`.
+`document_assistant/core.py` handles retrieval and answer validation; `store.py` stores each document with its SHA-256 and page passages; `api.py` serves FastAPI and the reading interface. Passages normalize Unicode compatibility characters such as PDF ligatures; the uploaded PDF bytes and content hash remain unchanged. Existing libraries must re-upload their PDFs to rebuild their extracted passages. The relevance filter is conservative and English-oriented; multilingual retrieval does not imply multilingual answer quality. The original CLI remains in `rag.py`; the previous web app and evaluator are preserved in `legacy/`.
 
 ## API
 
@@ -56,7 +56,7 @@ Question and document injection checks cover common direct patterns only. They a
 
 `docker build -t document-assistant .` then `docker run --rm -p 127.0.0.1:8787:8787 -v document-data:/data -e COFFEE_CHAT_URL=http://host.docker.internal:18086 -e COFFEE_EMBED_URL=http://host.docker.internal:18087 document-assistant`. Model servers run separately and must be reachable from the container. Container execution must be verified on a Docker-equipped host.
 
-Model and document rights remain separate: [Qwen](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF), [E5 conversion](https://huggingface.co/rodion-m/multilingual-e5-small-gguf), [Oster source manual](https://www.osterlatino.com/manuales/cafeteras_espresso/BVSTEM6601.pdf). Uploaded documents and weights are not committed.
+Model and document rights remain separate: [Qwen](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF), [E5 conversion](https://huggingface.co/rodion-m/multilingual-e5-small-gguf). Uploaded documents and weights are not committed.
 
 ## Interface preview
 
@@ -68,4 +68,4 @@ Captured from the running local app in Chrome with an empty library.
 
 ![Live answer from two synthetic PDFs](docs/demo.png)
 
-Upload the two original fictional PDFs in `examples/demo-library/` and ask when to replace the water filter. The Chrome demonstration returned the supported interval and a working PDF page citation. This is a functional smoke demonstration, not a real-manual benchmark. The local model still answered seven of twenty unsupported benchmark questions; keep the app as an evaluated prototype.
+Upload the two original fictional PDFs in `examples/demo-library/` and ask when to replace the water filter. The Chrome demonstration returned the supported interval and a working PDF page citation. This is a functional smoke demonstration, not a real-manual benchmark. The prototype is evaluated separately on controlled questions and a real PDF; see the measured results and remaining limits in `evaluation/README.md`.

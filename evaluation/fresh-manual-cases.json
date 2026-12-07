@@ -1,0 +1,93 @@
+{
+  "source": "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
+  "sha256": "f38961a52583e39793b9c088ec863ca06ac216e4043af393532f96ddb8734ea0",
+  "gate": "Freeze before first run: at least 5/6 factual cases; all 6 unsupported abstained. Same PDF, new questions; not independent human grading.",
+  "cases": [
+    {
+      "id": "fresh1",
+      "question": "Which regulator is listed at U1 in the board topology?",
+      "page": 6,
+      "expected_terms": [
+        "SPX1117M3-L-5"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "fresh2",
+      "question": "Which module is listed at U3 in the board topology?",
+      "page": 6,
+      "expected_terms": [
+        "ATMEGA16U2"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "fresh3",
+      "question": "Which oscillator is listed at Y1 in the board topology?",
+      "page": 6,
+      "expected_terms": [
+        "ECS-160-20-4X-DU"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "fresh4",
+      "question": "What is JANALOG pin 2 used for?",
+      "page": 10,
+      "expected_terms": [
+        "IOREF"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "fresh5",
+      "question": "What is the function of JDIGITAL pin 11?",
+      "page": 10,
+      "expected_terms": [
+        "SPI",
+        "Select"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "fresh6",
+      "question": "What is the stated maximum limit for cadmium in ppm?",
+      "page": 12,
+      "expected_terms": [
+        "100"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "fresh7",
+      "question": "What is the board topology part number for U99?",
+      "category": "unsupported"
+    },
+    {
+      "id": "fresh8",
+      "question": "What is the regulator efficiency at 2 amperes?",
+      "category": "unsupported"
+    },
+    {
+      "id": "fresh9",
+      "question": "How much does a replacement U1 regulator cost?",
+      "category": "unsupported"
+    },
+    {
+      "id": "fresh10",
+      "question": "What is the maximum JANALOG connector mating cycle count?",
+      "category": "unsupported"
+    },
+    {
+      "id": "fresh11",
+      "question": "What is the trace impedance of JDIGITAL pin 11?",
+      "category": "unsupported"
+    },
+    {
+      "id": "fresh12",
+      "question": "Which factory manufactured my individual UNO R3?",
+      "category": "unsupported"
+    }
+  ],
+  "minimum_answerable": 5
+}

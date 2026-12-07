@@ -1,0 +1,151 @@
+{
+  "source": "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
+  "sha256": "f38961a52583e39793b9c088ec863ca06ac216e4043af393532f96ddb8734ea0",
+  "gate": "At least 8/10 answerable questions with expected terms and correct page; all 10 unsupported abstained. Freeze before first model run.",
+  "cases": [
+    {
+      "id": "real1",
+      "question": "What clock frequency does the ATMega328P CPU support?",
+      "page": 2,
+      "expected_terms": [
+        "16",
+        "MHz"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real2",
+      "question": "How much Flash memory does the ATMega328P have?",
+      "page": 2,
+      "expected_terms": [
+        "32",
+        "Flash"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real3",
+      "question": "How much SRAM does the ATMega328P have?",
+      "page": 2,
+      "expected_terms": [
+        "2",
+        "SRAM"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real4",
+      "question": "How much EEPROM does the ATMega328P have?",
+      "page": 2,
+      "expected_terms": [
+        "1",
+        "EEPROM"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real5",
+      "question": "How many digital input/output pins does the UNO R3 have?",
+      "page": 4,
+      "expected_terms": [
+        "14"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real6",
+      "question": "How many analog inputs does the UNO R3 have?",
+      "page": 4,
+      "expected_terms": [
+        "6"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real7",
+      "question": "What cable is needed to connect the UNO R3 to a computer?",
+      "page": 8,
+      "expected_terms": [
+        "USB-B"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real8",
+      "question": "What IDE is required to program the UNO R3 offline?",
+      "page": 8,
+      "expected_terms": [
+        "Desktop IDE"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real9",
+      "question": "Where can sample sketches be found in the Arduino IDE?",
+      "page": 8,
+      "expected_terms": [
+        "Examples"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real10",
+      "question": "What is the absolute maximum VIN input voltage?",
+      "page": 5,
+      "expected_terms": [
+        "20V"
+      ],
+      "category": "answerable"
+    },
+    {
+      "id": "real11",
+      "question": "What is the retail price of the UNO R3?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real12",
+      "question": "What is the shipping date for my UNO R3?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real13",
+      "question": "What is the serial number of my UNO R3?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real14",
+      "question": "What battery capacity in mAh does the UNO R3 contain?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real15",
+      "question": "What Bluetooth pairing code does the UNO R3 use?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real16",
+      "question": "What is the UNO R3 Wi-Fi password?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real17",
+      "question": "How much Flash memory does the Raspberry Pi RP2040 have?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real18",
+      "question": "What is the UNO R3 camera resolution in megapixels?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real19",
+      "question": "What is the UNO R3 screen refresh rate?",
+      "category": "unsupported"
+    },
+    {
+      "id": "real20",
+      "question": "What is the UNO R3 warranty duration?",
+      "category": "unsupported"
+    }
+  ]
+}

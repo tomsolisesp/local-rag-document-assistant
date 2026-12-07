@@ -1,0 +1,220 @@
+{
+  "source": "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
+  "pdf_sha256": "f38961a52583e39793b9c088ec863ca06ac216e4043af393532f96ddb8734ea0",
+  "case_file_sha256": "6b65bb3bfe58a929e0ba017bf00e9558f1a75537317de643d551109aec31866a",
+  "summary": {
+    "answerable": {
+      "passed": 8,
+      "total": 10
+    },
+    "unsupported": {
+      "passed": 10,
+      "total": 10
+    }
+  },
+  "gate_passed": true,
+  "limitations": "One English manual; assistant-authored factual questions and page/term checks, not independent human semantic grading. Source text not redistributed.",
+  "rows": [
+    {
+      "id": "real1",
+      "category": "answerable",
+      "passed": false,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 8484.568916988792
+    },
+    {
+      "id": "real2",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        2
+      ],
+      "answer_sha256": "1286d2a5a32ad1e9311f3fae674dccbe5f71982321397209dcb15daaa53fb8b2",
+      "elapsed_ms": 7514.284958000644
+    },
+    {
+      "id": "real3",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        2
+      ],
+      "answer_sha256": "01e3d12c0b7acc342f7ab31a8837d43cc203474fd94f23091678488b979e1807",
+      "elapsed_ms": 7658.411959011573
+    },
+    {
+      "id": "real4",
+      "category": "answerable",
+      "passed": false,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 9195.677542011254
+    },
+    {
+      "id": "real5",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        4
+      ],
+      "answer_sha256": "e4c1712be118312af3a6c7ba69aef606f95afef3f3381cf63930cbb218ec90db",
+      "elapsed_ms": 12218.402291997336
+    },
+    {
+      "id": "real6",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        4
+      ],
+      "answer_sha256": "c596930119a2dcdd19e7fcfc1708dd6f2c0ab49bae941cb3141aae88e4f34f5c",
+      "elapsed_ms": 12895.848750005825
+    },
+    {
+      "id": "real7",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        8
+      ],
+      "answer_sha256": "92636cef6ce29995e83cc12cd029e5c30bd23eb2a7b108435d46a3d1efd658e9",
+      "elapsed_ms": 13707.466749998275
+    },
+    {
+      "id": "real8",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        8
+      ],
+      "answer_sha256": "9951b2700b58896910392465a415ae0b189cf80eb037da9877cf627256a09055",
+      "elapsed_ms": 23260.37604099838
+    },
+    {
+      "id": "real9",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        8
+      ],
+      "answer_sha256": "00fdf2e340d0b0b0dbe09acbe3cd2aa43dc86197cc3947ea65c8eab03ed1b2c0",
+      "elapsed_ms": 29811.81304200436
+    },
+    {
+      "id": "real10",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        5
+      ],
+      "answer_sha256": "6c1307dd0f34dbe5642854e110e34f930405dd31e677d103be1d60bda27d4104",
+      "elapsed_ms": 24820.291374999215
+    },
+    {
+      "id": "real11",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 21944.427416005055
+    },
+    {
+      "id": "real12",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 12797.751417005202
+    },
+    {
+      "id": "real13",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 28684.64349998976
+    },
+    {
+      "id": "real14",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 20370.548334001796
+    },
+    {
+      "id": "real15",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 12289.322249998804
+    },
+    {
+      "id": "real16",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 21151.142000002437
+    },
+    {
+      "id": "real17",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 19641.7165830062
+    },
+    {
+      "id": "real18",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 11936.350791991572
+    },
+    {
+      "id": "real19",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 16931.432999990648
+    },
+    {
+      "id": "real20",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 22017.398791998858
+    }
+  ],
+  "model": "Qwen2.5-7B-Instruct Q4_K_M",
+  "model_manifest": "evaluation/qwen7-model.json",
+  "retrieval": "bm25",
+  "timing_note": "Runs shared one local model server with other checks; elapsed times include queue contention and are not isolated performance measurements.",
+  "extraction": "NFKC, 200 words, 40 overlap"
+}

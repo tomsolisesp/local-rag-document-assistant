@@ -5,7 +5,7 @@ P = Passage("one", "doc", 1, "Press the cappuccino button twice for a large cup.
 
 
 def test_chunks_overlap():
-    result = list(chunks(" ".join(str(i) for i in range(210))))
+    result = list(chunks(" ".join(str(i) for i in range(210)), size=100, overlap=20))
     assert result[0].split()[-20:] == result[1].split()[:20]
     assert result[-1].split()[-1] == "209"
 
@@ -135,3 +135,26 @@ def test_unsupported_quote_abstains(monkeypatch):
         answer("How much does it cost?", [P], "unused")["status"]
         == "insufficient_evidence"
     )
+
+
+def test_wrong_topic_even_with_authentic_quote(monkeypatch):
+    from document_assistant import core
+    import json
+    monkeypatch.setattr(core, "post", lambda *args: {"choices": [{"message": {"content": json.dumps({"answer": "24 months", "id": "p1", "quote": "The warranty lasts 24 months."})}}]})
+    p = Passage("x", "doc", 1, "The warranty lasts 24 months.")
+    assert answer("What is the shipping date?", [p], "unused")["status"] == "insufficient_evidence"
+
+
+def test_generated_claims_are_not_exposed(monkeypatch):
+    from document_assistant import core
+    import json
+    outputs = iter([{"answer": "Press twice and it is free forever.", "id": "p1", "quote": P.text}, {"verdict": "supported"}])
+    monkeypatch.setattr(core, "post", lambda *args: {"choices": [{"message": {"content": json.dumps(next(outputs))}}]})
+    result = answer("How do I use the cappuccino button?", [P], "unused")
+    assert result["answer"] == P.text
+    assert "free" not in result["answer"]
+    assert result["answer_mode"] == "source_excerpt"
+
+
+def test_pdf_ligatures_normalized_before_indexing():
+    assert list(chunks("Use the oﬄine IDE to conﬁgure the board.")) == ["Use the offline IDE to configure the board."]
