@@ -1,5 +1,7 @@
 # Local RAG document assistant
 
+[![Tests](https://github.com/tomsolisesp/local-rag-document-assistant/actions/workflows/tests.yml/badge.svg?branch=codex%2Fportfolio-improvements-2026-12-07)](https://github.com/tomsolisesp/local-rag-document-assistant/actions/workflows/tests.yml)
+
 Ask questions across multiple text PDFs using local Qwen generation, keyword retrieval, multilingual embeddings or hybrid search. Every displayed answer must carry an exact quote tied to the cited document and page. A verified quote establishes provenance, not semantic correctness.
 
 ## Run on macOS
@@ -55,3 +57,9 @@ Question and document injection checks cover common direct patterns only. They a
 `docker build -t document-assistant .` then `docker run --rm -p 127.0.0.1:8787:8787 -v document-data:/data -e COFFEE_CHAT_URL=http://host.docker.internal:18086 -e COFFEE_EMBED_URL=http://host.docker.internal:18087 document-assistant`. Model servers run separately and must be reachable from the container. Container execution must be verified on a Docker-equipped host.
 
 Model and document rights remain separate: [Qwen](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF), [E5 conversion](https://huggingface.co/rodion-m/multilingual-e5-small-gguf), [Oster source manual](https://www.osterlatino.com/manuales/cafeteras_espresso/BVSTEM6601.pdf). Uploaded documents and weights are not committed.
+
+## Interface preview
+
+![Actual local reading interface](docs/interface.png)
+
+Captured from the running local app in Chrome with an empty library.
