@@ -1,50 +1,57 @@
-# Coffee Manual Assistant
+# Local RAG document assistant
 
-Ask a question about the Oster PrimaLatte BVSTEM6601 in English or Spanish. The local web app searches the official manual, generates an answer with Qwen and shows the supporting excerpt with a clickable PDF page. Model inference runs on your computer.
-
-> **How do I make a large cappuccino?** Press the cappuccino button twice. [Check PDF page 25](https://www.osterlatino.com/manuales/cafeteras_espresso/BVSTEM6601.pdf#page=25).
+Ask questions across multiple text PDFs using local Qwen generation, keyword retrieval, multilingual embeddings or hybrid search. Every displayed answer must carry an exact quote tied to the cited document and page. A verified quote establishes provenance, not semantic correctness.
 
 ## Run on macOS
 
-Prerequisites include Python 3.11 or newer, curl and llama.cpp. Tested on Apple Silicon with llama.cpp build 9550. The launcher uses CPU inference. Allow approximately 2 GB of disk space and internet access on first run.
+Install Python 3.11+ and llama.cpp (`brew install llama.cpp`), then run `./run.sh`. The launcher downloads checksum-verified Qwen and E5 models, imports the Oster manual if the library is empty, and opens an API at http://127.0.0.1:8787. Add further PDFs from the library panel. The first run requires internet access and roughly 2 GB for model weights.
+
+For an existing local model server:
 
 ```bash
-brew install llama.cpp
-git clone https://github.com/tomsolisesp/coffee-manual-assistant.git
-cd coffee-manual-assistant
-./run.sh
+python3.11 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements-dev.txt
+export COFFEE_CHAT_URL=http://127.0.0.1:18086
+export COFFEE_EMBED_URL=http://127.0.0.1:18087
+python app.py
+python -m pytest -q
+python benchmark.py --live
 ```
 
-Open **http://127.0.0.1:8787** when the launcher prints the address. The first run downloads two models, checks their SHA-256 hashes and indexes the PDF. Subsequent runs reuse the index and model files. Leave the terminal open while using the app. Press Ctrl+C to stop. The application uses local ports 8787, 18086 and 18087.
+## Architecture
 
-## How a question becomes an answer
-
-| Step | Implementation |
-| --- | --- |
-| Read | Extract text with pypdf from each PDF page separately. The original 43-page manual produced 193 passages. Diagram pixels are outside the index. |
-| Index | Store up to 100 words per passage, with a 20-word overlap, a page number and a multilingual E5 embedding. |
-| Search | Rank passages by BM25 keyword overlap and E5 cosine similarity. Combine the top 20 from each list using reciprocal rank fusion. Pass the best five to the generator. |
-| Answer | Qwen2.5-1.5B-Instruct receives the question and retrieved passages. It returns a brief answer, a passage ID and a supporting quote. |
-| Cite | The application looks for the exact quote in the retrieved text and links to its actual PDF page. It withholds the answer if it cannot verify a quote. If the generated answer is too short to stand alone, it displays the verified excerpt. |
-
-The link uses the page position in the PDF viewer. The manual repeats instructions in several languages, so equivalent answers can point to different pages.
-
-## Check the results
-
-With the app running, open a second terminal in the repository:
-
-```bash
-.venv/bin/python rag.py ask "¿Cómo preparo un cappuccino grande?"
-.venv/bin/python evaluate.py
+```mermaid
+flowchart LR
+ A[PDF uploads] --> B[Page extraction and overlapping passages]
+ B --> C[Content-addressed local collection]
+ Q[Question] --> D[BM25 / E5 / reciprocal-rank fusion]
+ C --> D
+ D --> E[Local Qwen structured response]
+ E --> F[Exact citation and quote checks]
+ F --> G[Answer with PDF page / abstention]
 ```
 
-The evaluation runs the actual embedding and generation models. It checks two answerable prompts for the expected page and instruction, and two unsupported prompts for abstention. [Recorded run](examples/evaluation.json). Four hand-written cases establish a smoke test. Exact quote matching verifies where a passage came from, but the answer may still misinterpret it. Inspect the quote when precision matters.
+`document_assistant/core.py` handles retrieval and answer validation; `store.py` stores each document with its SHA-256 and page passages; `api.py` serves FastAPI and the reading interface. The original CLI remains in `rag.py`; the previous web app and evaluator are preserved in `legacy/`.
 
-## Explore the code
+## API
 
-- [rag.py](rag.py) implements ingestion, embedding, retrieval and generation.
-- [app.py](app.py) serves the [web interface](index.html) on localhost.
-- [PDF walkthrough](https://colab.research.google.com/github/tomsolisesp/coffee-manual-assistant/blob/main/pdf-to-cards.ipynb) shows how one page becomes overlapping passages.
-- [Original retrieval baseline](https://colab.research.google.com/github/tomsolisesp/coffee-manual-assistant/blob/main/manual-search.ipynb) evaluates BM25 on five manually curated notes.
+- `GET /health`, `GET /documents`: service and library state.
+- `POST /documents`: multipart PDF upload (10 MB, 300 pages; no OCR).
+- `GET /documents/{sha256}`: the original uploaded PDF.
+- `POST /ask`: question and `bm25`, `embeddings` or `hybrid` mode.
+- `/docs`: interactive API schema.
 
-The launcher fetches model weights from [Qwen](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) and the [multilingual E5 GGUF conversion](https://huggingface.co/rodion-m/multilingual-e5-small-gguf). The [source manual](https://www.osterlatino.com/manuales/cafeteras_espresso/BVSTEM6601.pdf) is downloaded from Oster. Weights, manual text and the generated index stay outside version control, apart from short evidence excerpts in the evaluation.
+Structured request logs contain request IDs, status and elapsed time, not document text or user questions. Embeddings are cached per collection in memory; uploading a document invalidates the cache. Run one worker because the local file collection uses process-local locks.
+
+## Evaluation and limitations
+
+The [100-question controlled benchmark](evaluation/README.md) uses explicitly fictional documents and labels. It compares recall@5 and reciprocal rank, measures latency, and checks citations/abstention with actual local model calls when `--live` is supplied. The original four Oster smoke cases are retained separately. Reports distinguish controlled tests from real-document performance; no production accuracy guarantee is implied.
+
+Question and document injection checks cover common direct patterns only. They are defense in depth, not a complete prompt-injection defense. The model has no tool execution, filesystem or secret access. Scanned PDFs, very large documents and hostile PDF parsing are outside the supported local-demo threat model. Do not expose the service publicly without authentication, quotas and isolated PDF processing.
+
+## Container
+
+`docker build -t document-assistant .` then `docker run --rm -p 127.0.0.1:8787:8787 -v document-data:/data -e COFFEE_CHAT_URL=http://host.docker.internal:18086 -e COFFEE_EMBED_URL=http://host.docker.internal:18087 document-assistant`. Model servers run separately and must be reachable from the container. Container execution must be verified on a Docker-equipped host.
+
+Model and document rights remain separate: [Qwen](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF), [E5 conversion](https://huggingface.co/rodion-m/multilingual-e5-small-gguf), [Oster source manual](https://www.osterlatino.com/manuales/cafeteras_espresso/BVSTEM6601.pdf). Uploaded documents and weights are not committed.

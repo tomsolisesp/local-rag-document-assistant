@@ -50,5 +50,15 @@ export COFFEE_CHAT_URL="http://127.0.0.1:$chat_port"
 export COFFEE_EMBED_URL="http://127.0.0.1:$embed_port"
 start_model qwen "$chat_port" -c 4096
 start_model e5 "$embed_port" --embedding --pooling mean -c 512 -ub 512
-if [[ ! -f .coffee-data/index.json ]]; then .venv/bin/python rag.py index; fi
+.venv/bin/python - <<'INGEST'
+from pathlib import Path
+import subprocess, tempfile
+from document_assistant.store import Store
+store = Store('.document-data')
+if not store.documents():
+    with tempfile.TemporaryDirectory() as temp:
+        pdf = Path(temp) / 'manual.pdf'
+        subprocess.run(['curl', '-fsSL', '--retry', '2', '--max-time', '120', 'https://www.osterlatino.com/manuales/cafeteras_espresso/BVSTEM6601.pdf', '-o', str(pdf)], check=True)
+        store.add(pdf.read_bytes(), 'Oster PrimaLatte.pdf')
+INGEST
 .venv/bin/python app.py

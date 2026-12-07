@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fixture:1:0",
+    "document": "fixture",
+    "page": 1,
+    "text": "For the fictional Atlas machine, filter: Replace the water filter every 30 days."
+  },
+  {
+    "id": "fixture:2:0",
+    "document": "fixture",
+    "page": 2,
+    "text": "For the fictional Atlas machine, tray: Wash the drip tray with warm water."
+  },
+  {
+    "id": "fixture:3:0",
+    "document": "fixture",
+    "page": 3,
+    "text": "For the fictional Atlas machine, tank: The water tank holds 1200 milliliters."
+  },
+  {
+    "id": "fixture:4:0",
+    "document": "fixture",
+    "page": 4,
+    "text": "For the fictional Atlas machine, sleep: Sleep mode begins after 20 minutes."
+  },
+  {
+    "id": "fixture:5:0",
+    "document": "fixture",
+    "page": 5,
+    "text": "For the fictional Atlas machine, warranty: The warranty lasts 24 months."
+  },
+  {
+    "id": "fixture:6:0",
+    "document": "fixture",
+    "page": 6,
+    "text": "For the fictional Atlas machine, power: The rated power is 900 watts."
+  },
+  {
+    "id": "fixture:7:0",
+    "document": "fixture",
+    "page": 7,
+    "text": "For the fictional Atlas machine, voltage: Use a 220 volt supply."
+  },
+  {
+    "id": "fixture:8:0",
+    "document": "fixture",
+    "page": 8,
+    "text": "For the fictional Atlas machine, weight: The machine weighs 4 kilograms."
+  },
+  {
+    "id": "fixture:9:0",
+    "document": "fixture",
+    "page": 9,
+    "text": "For the fictional Atlas machine, width: The machine width is 25 centimeters."
+  },
+  {
+    "id": "fixture:10:0",
+    "document": "fixture",
+    "page": 10,
+    "text": "For the fictional Atlas machine, height: The machine height is 35 centimeters."
+  },
+  {
+    "id": "fixture:11:0",
+    "document": "fixture",
+    "page": 11,
+    "text": "For the fictional Atlas machine, depth: The machine depth is 30 centimeters."
+  },
+  {
+    "id": "fixture:12:0",
+    "document": "fixture",
+    "page": 12,
+    "text": "For the fictional Atlas machine, cleaning: Run the cleaning cycle every 14 days."
+  },
+  {
+    "id": "fixture:13:0",
+    "document": "fixture",
+    "page": 13,
+    "text": "For the fictional Atlas machine, descale: Use 100 milliliters of descaling solution."
+  },
+  {
+    "id": "fixture:14:0",
+    "document": "fixture",
+    "page": 14,
+    "text": "For the fictional Atlas machine, warmup: The warmup cycle takes 45 seconds."
+  },
+  {
+    "id": "fixture:15:0",
+    "document": "fixture",
+    "page": 15,
+    "text": "For the fictional Atlas machine, noise: The specified noise level is 60 decibels."
+  },
+  {
+    "id": "fixture:16:0",
+    "document": "fixture",
+    "page": 16,
+    "text": "For the fictional Atlas machine, cord: The power cord length is 150 centimeters."
+  },
+  {
+    "id": "fixture:17:0",
+    "document": "fixture",
+    "page": 17,
+    "text": "For the fictional Atlas machine, pressure: The pump pressure is 15 bars."
+  },
+  {
+    "id": "fixture:18:0",
+    "document": "fixture",
+    "page": 18,
+    "text": "For the fictional Atlas machine, storage: Store the machine between 10 and 30 degrees Celsius."
+  },
+  {
+    "id": "fixture:19:0",
+    "document": "fixture",
+    "page": 19,
+    "text": "For the fictional Atlas machine, brew: A standard brew uses 18 grams of ground coffee."
+  },
+  {
+    "id": "fixture:20:0",
+    "document": "fixture",
+    "page": 20,
+    "text": "For the fictional Atlas machine, rinse: The rinse cycle uses 200 milliliters of water."
+  }
+]
