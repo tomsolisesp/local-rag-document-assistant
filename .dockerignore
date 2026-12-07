@@ -1,0 +1,6 @@
+.git
+.venv
+.coffee-data
+.document-data
+__pycache__
+.pytest_cache

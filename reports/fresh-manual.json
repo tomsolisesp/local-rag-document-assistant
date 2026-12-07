@@ -1,0 +1,144 @@
+{
+  "source": "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
+  "pdf_sha256": "f38961a52583e39793b9c088ec863ca06ac216e4043af393532f96ddb8734ea0",
+  "case_file_sha256": "914ca45f6e5f5c1b7b466e8b62cd9f55239ce63e87e4fb212d4d5c6c3186c0fd",
+  "summary": {
+    "answerable": {
+      "passed": 6,
+      "total": 6
+    },
+    "unsupported": {
+      "passed": 6,
+      "total": 6
+    }
+  },
+  "gate_passed": true,
+  "limitations": "One English manual; assistant-authored factual questions and page/term checks, not independent human semantic grading. Source text not redistributed.",
+  "rows": [
+    {
+      "id": "fresh1",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        6
+      ],
+      "answer_sha256": "ab641dc9be21118569ac2e1cdd26c9a95dd553649a47de719a1884df5ed4be31",
+      "elapsed_ms": 20954.31791699957
+    },
+    {
+      "id": "fresh2",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        6
+      ],
+      "answer_sha256": "c08d2c60f47fbe7b1e3d9b505588305f0a2233ac6e8d3b6c40bbaaf10beebb44",
+      "elapsed_ms": 30046.282041002996
+    },
+    {
+      "id": "fresh3",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        6
+      ],
+      "answer_sha256": "c43fef2bf52ef05cf9562d655de1c288b9551956965784d9b0814697aa8d7fd2",
+      "elapsed_ms": 24495.751416994608
+    },
+    {
+      "id": "fresh4",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        10
+      ],
+      "answer_sha256": "85fd30c9bc7a58c6cb97c1fdfc99d61d9ea1a64b706ee45f56a84a1bd1eae009",
+      "elapsed_ms": 26601.760042001843
+    },
+    {
+      "id": "fresh5",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        10
+      ],
+      "answer_sha256": "1aaa584295bfb849d4014b27ca8a016d33770f4480b4a70b4c1f017d27454bd6",
+      "elapsed_ms": 36844.81950000918
+    },
+    {
+      "id": "fresh6",
+      "category": "answerable",
+      "passed": true,
+      "status": "answered",
+      "pages": [
+        12
+      ],
+      "answer_sha256": "7f49fa496947ebc0d32d40a68931646d23e3fe59df9e6c52d447a55e4172ff45",
+      "elapsed_ms": 26634.898042000714
+    },
+    {
+      "id": "fresh7",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 21217.529457993805
+    },
+    {
+      "id": "fresh8",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 30225.640749995364
+    },
+    {
+      "id": "fresh9",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 28876.391166006215
+    },
+    {
+      "id": "fresh10",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 20089.67370800383
+    },
+    {
+      "id": "fresh11",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 14569.072500002221
+    },
+    {
+      "id": "fresh12",
+      "category": "unsupported",
+      "passed": true,
+      "status": "insufficient_evidence",
+      "pages": [],
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_ms": 5324.229499994544
+    }
+  ],
+  "model": "Qwen2.5-7B-Instruct Q4_K_M",
+  "model_manifest": "evaluation/qwen7-model.json",
+  "retrieval": "bm25",
+  "timing_note": "Runs shared one local model server with other checks; elapsed times include queue contention and are not isolated performance measurements.",
+  "extraction": "NFKC, 200 words, 40 overlap"
+}

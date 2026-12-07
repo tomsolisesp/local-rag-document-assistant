@@ -1,0 +1,8 @@
+{
+  "scope": "Local, English source-excerpt portfolio prototype, not public production service",
+  "synthetic_development": {"answerable_minimum": 52, "answerable_total": 60, "unsupported_required": 20, "direct_injections_required": 20, "reason": "Retain prior 52/60 answerable coverage while eliminating observed unsupported answers in this suite."},
+  "real_manual_development": {"answerable_minimum": 8, "answerable_total": 10, "unsupported_required": 10},
+  "fresh_questions_same_manual": {"answerable_minimum": 5, "answerable_total": 6, "unsupported_required": 6},
+  "other_requirements": ["unit/API tests pass", "real local-model browser upload/citation/abstention smoke passes", "GitHub CI container build/startup passes"],
+  "limitations": "Small, assistant-labeled English samples. Fresh questions share the PDF, not independent documents. No broad semantic, language, security, latency or production guarantee."
+}

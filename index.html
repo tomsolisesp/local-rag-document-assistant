@@ -1,31 +1,8 @@
-<!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Coffee Manual Assistant</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f7f3eb;color:#302820;font:1.05rem/1.55 "DM Sans",system-ui,sans-serif}main{max-width:49rem;margin:8vh auto;padding:1.5rem}
-header{border-top:5px solid #8c462a;padding-top:1.4rem}h1{font:normal clamp(2.4rem,7vw,4.7rem)/1 Georgia,serif;margin:.6rem 0 1.3rem}label{display:block;font-weight:650;margin:2rem 0 .5rem}
-textarea{width:100%;padding:1rem;font:inherit;background:#fffdf9;color:inherit;border:1px solid #887968;border-radius:6px;resize:vertical}
-button{background:#67371f;color:white;border:0;border-radius:5px;padding:.65rem 1.2rem;font:inherit;cursor:pointer;margin-top:.5rem}button:disabled{opacity:.6}blockquote{margin:1rem 0;padding:.3rem 1rem;border-left:3px solid #996342}a{color:#703720}#answer{white-space:pre-line}#panel{margin-top:2rem}
-</style>
-<main><header><small>Oster PrimaLatte · BVSTEM6601</small><h1>Coffee Manual Assistant</h1></header>
-<form><label for="question">Ask about the manual</label><textarea id="question" rows="2" maxlength="600" required>How do I make a large cappuccino?</textarea><button>Find an answer</button></form>
-<section id="panel" aria-live="polite"><p id="answer"></p><blockquote id="quote" hidden></blockquote><a id="source" hidden target="_blank" rel="noreferrer"></a></section></main>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Document desk</title>
+<style>:root{font-family:system-ui;color:#263444;background:#edf3fa}*{box-sizing:border-box}body{margin:0}main{max-width:1200px;margin:auto;display:grid;grid-template-columns:300px 1fr;min-height:100vh}aside{background:#16324f;color:white;padding:40px 28px}article{background:white;padding:50px}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:44px;margin-top:0}h2{font-size:28px}p{line-height:1.6;max-width:68ch}label{display:block;margin:20px 0 8px}textarea,select,button,input{font:inherit;max-width:100%}textarea{width:100%;padding:16px;border:1px solid #8999ad;border-radius:8px}select{padding:8px}button{background:#2864c7;color:white;border:0;border-radius:6px;padding:12px 20px;cursor:pointer;margin-top:16px}button:disabled{opacity:.6}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #e2a400;outline-offset:3px}aside button{background:white;color:#16324f}aside li{margin:15px 0;overflow-wrap:anywhere}blockquote{border-left:4px solid #2864c7;margin:24px 0;padding-left:20px;line-height:1.6}#status{min-height:24px}a{color:#1855a5}@media(max-width:700px){main{display:block}article,aside{padding:28px}h1{font-size:34px}}</style>
+<main><aside><h2>Your library</h2><p>Add text PDFs. Your documents stay on this computer.</p><form id="upload"><label for="pdf">PDF document</label><input id="pdf" type="file" accept="application/pdf" required><button>Add document</button></form><p id="upload-status" role="status"></p><ul id="library"></ul></aside><article><h1>Ask your documents.</h1><p>Find a relevant excerpt and open its source page. Returned text is copied from your document.</p><form id="ask"><label for="question">Your question</label><textarea id="question" rows="4" maxlength="600" placeholder="How do I prepare a large cappuccino?" required></textarea><label for="mode">Search method</label><select id="mode"><option value="bm25">Keywords</option><option value="embeddings">Meaning</option><option value="hybrid">Keywords and meaning</option></select><br><button>Find an answer</button></form><p id="status" role="status" aria-live="polite"></p><section id="answer" aria-live="polite"></section><p><small>Check the evidence before relying on an answer. A matching quote does not guarantee that it answers your question.</small></p></article></main>
 <script>
-const form=document.querySelector('form'), button=form.querySelector('button');
-const question=document.querySelector('#question'), answer=document.querySelector('#answer');
-const quote=document.querySelector('#quote'), source=document.querySelector('#source');
-form.onsubmit=async event=>{
-  event.preventDefault(); button.disabled=true; quote.hidden=source.hidden=true;
-  answer.textContent='Searching the manual and checking the source…';
-  try {
-    const response=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:question.value})});
-    const data=await response.json();
-    if(!response.ok) throw new Error(data.error || 'Request failed.');
-    answer.textContent=data.status==='answered'?data.answer:'The retrieved passages did not provide enough evidence to verify an answer.';
-    if(data.sources?.length){
-      const evidence=data.sources[0]; quote.textContent=evidence.quote; source.href=evidence.url;
-      source.textContent='Read PDF page '+evidence.page; quote.hidden=source.hidden=false;
-    }
-  } catch(error){answer.textContent=error.message;} finally{button.disabled=false;}
-};
+const $=id=>document.getElementById(id);async function library(){const data=await(await fetch('/documents')).json();$('library').replaceChildren(...data.map(d=>{const li=document.createElement('li');li.textContent=d.name+' — '+d.pages+' pages';return li}))}library();
+$('upload').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;try{const form=new FormData();form.append('file',$('pdf').files[0]);const r=await fetch('/documents',{method:'POST',body:form});const data=await r.json();if(!r.ok)throw Error(data.detail||'Upload failed');$('upload-status').textContent='Document added.';await library()}catch(e){$('upload-status').textContent=e.message}finally{b.disabled=false}};
+$('ask').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;$('status').textContent='Reading your documents…';$('answer').replaceChildren();try{const r=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:$('question').value,mode:$('mode').value})});const d=await r.json();if(!r.ok)throw Error(typeof d.detail==='string'?d.detail:'Check your question and try again');$('status').textContent=d.status==='answered'?'Source excerpt found.':'The documents do not provide enough evidence.';if(d.answer){const p=document.createElement('p');p.textContent=d.answer;$('answer').append(p)}for(const s of d.sources){const quote=document.createElement('blockquote');quote.textContent=s.quote;const link=document.createElement('a');link.href=s.url;link.textContent='Read PDF page '+s.page;link.target='_blank';link.rel='noopener';if(d.answer_mode!=='source_excerpt')$('answer').append(quote);$('answer').append(link)}}catch(e){$('status').textContent=e.message}finally{b.disabled=false}};
 </script></html>
